@@ -27,7 +27,17 @@ int main() {
         cout << "MENU" << endl;
         cout << "Podaj numer czynnosci, ktora chcesz wykonac" << endl;
         cout << "0. Wyjscie" << endl;
+        cout << "1. Oblicz funkcje silnia" << endl;
         cin >> wyjscie;
+
+        if (wyjscie == 1) {
+            long long wynik = silnia(a);
+            if (wynik == -1) {
+                cout << "Silnia nie istnieje dla liczby ujemnej" << endl;
+            } else {
+                cout << "Silnia liczby " << a << " wynosi " << wynik << endl;
+            }
+        }
     } while(wyjscie != 0);
     return 0;
 }
