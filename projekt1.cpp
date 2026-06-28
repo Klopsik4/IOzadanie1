@@ -2,6 +2,20 @@
 
 using namespace std;
 
+long long silnia(int n) {
+
+    if (n < 0) {
+        return -1;
+    }
+
+    long long wynik = 1;
+    for (int i = 2; i <= n; i++) {
+        wynik *= i;
+    }
+
+    return wynik;
+}
+
 int main() {
     int a, b;
     cout << "Podaj liczbe calkowita ";
